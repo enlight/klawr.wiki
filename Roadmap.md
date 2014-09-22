@@ -1,2 +1,3 @@
-This is what I'm working on now or plan to work on in the near future (in addition to the multitude of issues that are already on GitHub):
-* Workflow: When a user creates a new Klawr Blueprint display a dialog that lets them pick a class from the game scripts assembly from a tree view of relevant types defined in the game scripts assembly (eventually this will be expanded to display relevant types from other assemblies). Also provide a *Create New Script* button on the dialog to generate a new script file from a template, this will work just like the current dialog that lets the user set the name and location of the script file. If the user decides to create a new script the game scripts assembly is immediately recompiled, reloaded, and the tree view refreshed, thus allowing the user to select the newly added class in the tree view (ideally the new class will be auto-selected and the user will only have to confirm the selection).
+Next up on my list:
+- [Issue #4](https://github.com/enlight/klawr/issues/4)
+- [Issue #8](https://github.com/enlight/klawr/issues/8) (will make debugging a bit easier)
