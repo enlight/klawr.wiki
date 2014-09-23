@@ -9,6 +9,7 @@ Klawr auto-generates some code in the engine source directory, here are some loc
         consists of auto-generated wrappers for the UE4 API.
       Build/Win64/Inc/Plugins/KlawrRuntimePlugin/
         Contains auto-generated C++ and C# wrappers for the UE4 API, 
-        the C++ wrappers are included and built as part of the KlawrRuntimePlugin,
-        the C# wrappers are included in the Klawr.UnrealEngine project.
+        the C++ wrappers are included and built as part of the 
+        KlawrRuntimePlugin, the C# wrappers are included and built
+        in the Klawr.UnrealEngine project.
 ```
