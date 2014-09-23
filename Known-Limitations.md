@@ -1,0 +1,1 @@
+- All C# script component classes must directly subclass Klawr.UnrealEngine.UKlawrScriptComponent, this can be fixed by improving EngineAppDomainManager.GetComponentTypeInfo().
