@@ -1,1 +1,1 @@
-I'm currently dealing with some hairy issues relating to circular references between native and managed objects in the post-PIE cleanup code.
+Currently working on [issue #18](https://github.com/enlight/klawr/issues/18), then I'll probably get started on [issue #23](https://github.com/enlight/klawr/issues/23).
