@@ -1,1 +1,1 @@
-Currently working on [issue #18](https://github.com/enlight/klawr/issues/18), then I'll probably get started on [issue #23](https://github.com/enlight/klawr/issues/23).
+Currently working on [issue #23](https://github.com/enlight/klawr/issues/23).
