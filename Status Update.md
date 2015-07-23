@@ -1,1 +1,0 @@
-Currently working on [issue #23](https://github.com/enlight/klawr/issues/23).
